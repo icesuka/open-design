@@ -1,0 +1,40 @@
+{
+  "candidateId": "170447e6-35da-4139-94b5-155cc2a6bb5f",
+  "projectId": "6fa2abb4-ef0a-4e5c-adc8-b3d3cd43f203",
+  "runId": "3015c5a0-bec4-456e-90a5-b5d85ec069f1",
+  "conversationId": "3ef77fae-476a-45b1-8d73-bb19a5d009fa",
+  "provenance": {
+    "summary": "Detected from context/source-context.md, README.md, SKILL.md, ui_kits/app/README.md after a successful run.",
+    "detectedAt": 1786213954277
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 1506,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 5240,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3134,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3136,
+      "copied": true
+    }
+  ]
+}
